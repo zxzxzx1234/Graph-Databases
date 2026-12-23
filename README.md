@@ -15,6 +15,7 @@ python src/sysinfo.py
 python src/download_data.py
 python src/prepare_data.py --seed 42
 python src/load_neo4j.py --size S
+python src/load_pg.py --size S
 ```
 
 The passwords in `.env` should be changed before the first start of the containers.
