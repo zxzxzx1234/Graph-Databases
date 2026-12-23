@@ -1,0 +1,35 @@
+check,neo4j,postgres,result
+count users,1000,1000,OK
+count movies,12268,12268,OK
+count genres,19,19,OK
+count tags,979,979,OK
+count ratings,150552,150552,OK
+count liked,76524,76524,OK
+count movie genres,27066,27066,OK
+count tag applications,1788,1788,OK
+ratings per genre 1,Action: 48128,Action: 48128,OK
+ratings per genre 2,Adventure: 37334,Adventure: 37334,OK
+ratings per genre 3,Animation: 10198,Animation: 10198,OK
+ratings per genre 4,Children: 12876,Children: 12876,OK
+ratings per genre 5,Comedy: 52597,Comedy: 52597,OK
+ratings per genre 6,Crime: 25325,Crime: 25325,OK
+ratings per genre 7,Documentary: 1573,Documentary: 1573,OK
+ratings per genre 8,Drama: 64366,Drama: 64366,OK
+ratings per genre 9,Fantasy: 17853,Fantasy: 17853,OK
+ratings per genre 10,Film-Noir: 1342,Film-Noir: 1342,OK
+ratings per genre 11,Horror: 11394,Horror: 11394,OK
+ratings per genre 12,IMAX: 7210,IMAX: 7210,OK
+ratings per genre 13,Musical: 5217,Musical: 5217,OK
+ratings per genre 14,Mystery: 12010,Mystery: 12010,OK
+ratings per genre 15,Romance: 25526,Romance: 25526,OK
+ratings per genre 16,Sci-Fi: 28719,Sci-Fi: 28719,OK
+ratings per genre 17,Thriller: 41528,Thriller: 41528,OK
+ratings per genre 18,War: 7638,War: 7638,OK
+ratings per genre 19,Western: 2859,Western: 2859,OK
+most liked 1,"Shawshank Redemption, The (1994): 429","Shawshank Redemption, The (1994): 429",OK
+most liked 2,Pulp Fiction (1994): 385,Pulp Fiction (1994): 385,OK
+most liked 3,Forrest Gump (1994): 364,Forrest Gump (1994): 364,OK
+most liked 4,"Matrix, The (1999): 358","Matrix, The (1999): 358",OK
+most liked 5,"Silence of the Lambs, The (1991): 357","Silence of the Lambs, The (1991): 357",OK
+movies within 2 hops of movie 27,141,141,OK
+movies within 4 hops of movie 27,7633,7633,OK

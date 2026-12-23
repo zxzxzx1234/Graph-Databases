@@ -1,0 +1,12 @@
+system,size,seconds
+neo4j,S,18.27
+neo4j,M,67.83
+neo4j,L,241.58
+neo4j,S,8.27
+neo4j,S,7.97
+neo4j,S,8.01
+postgres,S,3.8
+postgres,M,17.61
+postgres,L,82.54
+postgres,S,2.04
+postgres,S,2.01
